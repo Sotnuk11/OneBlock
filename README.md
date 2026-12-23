@@ -1,4 +1,4 @@
-# OneBlock
+# OneBlock outdated
 
 A full game mode for Minecraft servers, written in **Kotlin** for **Paper / Folia**. Players mine a single "core" block on a private island, level up, trade on a player-driven market and fight through co-op dungeons.
 Current version: `1.0.0-rc.7` (release candidate).
